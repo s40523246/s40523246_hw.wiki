@@ -1,3 +1,11 @@
+Welcome to the 2016fallcp_hw wiki!
+
+#  Week 1
+
+## 創造力: 
+* 自學能力(英文+知識) 
+* 程式能力(邏輯+數學) 
+* 想像力(勇於挑戰)
 自學能力(英文+知識)+程式能力(邏輯+數學)+想像力(勇於挑戰)=創造力
   
 
@@ -10,46 +18,44 @@
 程式能力 運用工具(電腦 網路)
 想像能力 因想而成像
 
+## 設計必備能力:
+1. 口語
+2. 文字
+3. 2D(平面)
+4. 3D(包括:影音)
+5. 數學(理論分析)
+6. 原型(實作)
+
+# Week 2
+
+github page
+
+ index.html
+
+ html img
+
+ html a (超連結)
+
+ex:[s40523246](https://s40523246.github.io/)
+
+# Week 3
+
+ [ShareX錄製視頻](https://getsharex.com/#)
+
+ path 影音存檔目錄(位置)
+
+ recording options 影音設備選定
+
+ shift+Print Scr 開始錄製/停止錄製
+
+ Zoomlt內建工具 (縮放螢幕、書寫版面)
+
+ C:\mde\ana2016fal\data\apps
+
+ [Vimeo上傳視頻](https://vimeo.com/user24079973) (虎尾科大機械設計工程)
 
 
 
-
-Home
-機械設計工程系課程 edited this page 11 days ago · 5 revisions
- Pages 8
-計算機程式課程
-
-上課筆記
-上課進度
-submodule 用法
-電腦發展歷程
-Python3 程式導覽
-課程評分資料規劃
-歷年課程參考資料
-Clone this wiki locally
-
-
-https://github.com/mdecourse/2016fallcp.wiki.git
- Clone in Desktop
-Welcome to the 2016fallcp wiki!
-
-課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
-
-利用 Brython-server 建立的網際程式系統: http://8888.kmol.info
-
-利用 Github Pages 建立的 Reeborg 機器人網際程式系統: https://mdecourse.github.io/reeborg2016/reeborg.html
-
-用來建立 Windows 10 環境下跨操作系統的可攜 Python3 程式環境主體, Anaconda: https://www.continuum.io/downloads
-
-網際互動式 Delta 3D Printer: https://mdecourse.github.io/2016fallcp/delta/
-
-http://onlywei.github.io/explain-git-with-d3/
-
-https://github.com/jgm/gitit
-
-Python 導入系統軟體教學
-
-https://techcrunch.com/2016/05/17/coding-school-42-plans-to-educate-10000-students-in-silicon-valley-for-free/
 
 
 
