@@ -35,3 +35,20 @@ https://github.com/jgm/gitit
 Python 導入系統軟體教學
 
 https://techcrunch.com/2016/05/17/coding-school-42-plans-to-educate-10000-students-in-silicon-valley-for-free/
+
+自學能力(英文+知識)+程式能力(邏輯+數學)+想像力(勇於挑戰)=創造力
+  
+
+我為甚麼還需要到學校
+1.與同學實體會面互相合作
+2.資料太多 老師可指定一個方向
+
+
+
+程式能力 運用工具(電腦 網路)
+想像能力 因想而成像
+
+
+
+
+
